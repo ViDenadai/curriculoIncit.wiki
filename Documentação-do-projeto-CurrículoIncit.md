@@ -2,7 +2,7 @@
 É uma classe do Controller responsável por tratar do cadastro de um novo usuário, login, recuperação de senha, adição/remoção de currículo do usuário comum, atualização do arquivo do currículo do usuário comum, adição/remoção de interesses da empresa. Está diretamente ligada às classes model Access.php e System.php 
 
 ## Função newAccount 
-_/IntecPhp/Controller/UserController_
+_/newAccount_
 
 _Description:_
 Criação de uma nova conta
@@ -26,7 +26,7 @@ _Response:_JSON
 }
 
 ## Função login 
-_/IntecPhp/Controller/UserController_
+_/login_
 
 _Description:_
 Acesso à plataforma
