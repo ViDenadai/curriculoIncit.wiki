@@ -1,10 +1,7 @@
-# Introdução 
-O documento abaixo descreve as funções das classes Controller existentes no projeto CurriculoIncit. Os nomes das classes são: _UserController.php_, _CurriculumController.php_
-
-## Classe UserController.php
+# Classe UserController.php
 É uma classe do Controller responsável por tratar do cadastro de um novo usuário, login, recuperação de senha, adição/remoção de currículo do usuário comum, atualização do arquivo do currículo do usuário comum, adição/remoção de interesses da empresa. Está diretamente ligada às classes model Access.php e System.php 
 
-### Função newAccount 
+## Função newAccount 
 **_/newAccount_**
 
 **_Description:_**
@@ -30,7 +27,7 @@ Criação de uma nova conta
             data: [ ]
          }
 
-### Função login 
+## Função login 
 **_/login_**
 
 **_Description:_**
@@ -53,7 +50,7 @@ Acesso à plataforma
             data: [ ]
          }
 
-### Função forgetMyPass
+## Função forgetMyPass
 **_/forgetMyPass_**
 
 **_Description:_**
@@ -75,7 +72,7 @@ Acesso à plataforma
             data: [ ]
          }
 
-### Função forgetMyPass
+## Função forgetMyPass
 **_/changeMyPass_**
 
 **_Description:_**
@@ -99,11 +96,11 @@ Acesso à plataforma
             data: [ ]
          }
 
-## Classe CurriculumController.php
+# Classe CurriculumController.php
 É uma classe do Controller responsável pela adição/remoção de currículo do usuário comum, atualização do arquivo do currículo do usuário comum, adição/remoção de interesses da empresa. Está diretamente ligada às classes model System.php 
 
 
-### Função addCurriculum
+## Função addCurriculum
 **_/addCurriculum_**
 
 **_Description:_**
@@ -131,7 +128,7 @@ Adição de novos currículos do usuário comum
             data: [ ]
          }
 
-### Função addInterests
+## Função addInterests
 **_/addInterests_**
 
 **_Description:_**
@@ -154,7 +151,7 @@ Adição de novos interesses da empresa
             data: [ ]
          }
 
-### Função deleteInterest
+## Função deleteInterest
 **_/deleteInterest_**
 
 **_Description:_**
@@ -177,7 +174,7 @@ Remoção de um interesse da empresa
             data: [ ]
          }
 
-### Função updateCurriculum
+## Função updateCurriculum
 **_/updateCurriculum_**
 
 **_Description:_**
@@ -199,7 +196,7 @@ Atualização do arquivo de currículo do usuário comum
             data: [ ]
          }
 
-### Função removeCurriculum
+## Função removeCurriculum
 **_/updateCurriculum_**
 
 **_Description:_**
@@ -220,7 +217,7 @@ Remoção do currículo do usuário comum
             data: [ ]
          }
 
-### Função searchCurByInt
+## Função searchCurByInt
 **_/searchCurByInt_**
 
 **_Description:_**
