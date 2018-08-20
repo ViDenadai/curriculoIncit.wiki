@@ -150,3 +150,90 @@ Adição de novos interesses da empresa
             message: < string >
             data: [ ]
          }
+
+## Função deleteInterest
+**_/deleteInterest_**
+
+**_Description:_**
+Remoção de um interesse da empresa
+
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            interest: < string >,
+            id_user: < integer >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
+
+## Função updateCurriculum
+**_/updateCurriculum_**
+
+**_Description:_**
+Atualização do arquivo de currículo do usuário comum
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            id_user: < integer >,
+            id_file: < integer >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
+
+## Função removeCurriculum
+**_/updateCurriculum_**
+
+**_Description:_**
+Remoção do currículo do usuário comum
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            id_user: < integer >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
+
+## Função searchCurByInt
+**_/searchCurByInt_**
+
+**_Description:_**
+Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            id_user: < interests >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
