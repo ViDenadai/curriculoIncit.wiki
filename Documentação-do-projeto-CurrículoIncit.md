@@ -49,3 +49,104 @@ Acesso à plataforma
             message: < string >
             data: [ ]
          }
+
+## Função forgetMyPass
+**_/forgetMyPass_**
+
+**_Description:_**
+1ª Parte da Recuperação de senha - Responsável por tratar a inserção na tabela request_password e enviar o e-mail ao usuário
+
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            email: < string >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
+
+## Função forgetMyPass
+**_/changeMyPass_**
+
+**_Description:_**
+2ª Parte da Recuperação de senha - Comparação da hash proveniente do e-mail e alteração da senha
+
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            hash: < string >,
+            email: < string >,
+            newPass: < string >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
+
+# Classe CurriculumController.php
+É uma classe do Controller responsável pela adição/remoção de currículo do usuário comum, atualização do arquivo do currículo do usuário comum, adição/remoção de interesses da empresa. Está diretamente ligada às classes model System.php 
+
+
+## Função addCurriculum
+**_/addCurriculum_**
+
+**_Description:_**
+Adição de novos currículos do usuário comum
+
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            area: < string >,
+            course: < string >,
+            id_file: < integer >,
+            institute: < string >,
+            graduate_year: < integer >,
+            id_user: < integer >,
+            habilities: [ string ]
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
+
+## Função addInterests
+**_/addInterests_**
+
+**_Description:_**
+Adição de novos interesses da empresa
+
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            interests: [ string ],
+            id_user: < integer >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
