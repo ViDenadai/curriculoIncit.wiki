@@ -222,6 +222,7 @@ Remoção do currículo do usuário comum
 
 **_Description:_**
 Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
+
 **_Method:_** POST
 
 **_Params:_** 
@@ -256,6 +257,7 @@ Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
 
 **_Description:_**
 Busca dos currículos ligados à todos os interesses de uma empresa
+
 **_Method:_** POST
 
 **_Params:_** 
