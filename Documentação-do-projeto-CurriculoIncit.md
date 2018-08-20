@@ -227,7 +227,28 @@ Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
 **_Params:_** 
 
          {
-            id_user: < interests >
+            interests: [ string ]
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
+
+## Função searchCurByAllInt
+**_/searchCurByAllInt_**
+
+**_Description:_**
+Busca dos currículos ligados à todos os interesses de uma empresa
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            id_user: < integer >
          }
 
 **_Response:_** JSON
