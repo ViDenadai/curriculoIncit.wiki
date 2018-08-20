@@ -235,7 +235,20 @@ Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
          {
             code: < integer(200|400) >,
             message: < string >
-            data: [ ]
+            data: { 
+               interests: [
+                  {
+                     id: < integer >,    
+                     area: < string >,
+                     id_file: < integer >,
+                     reg_date: < dateTime >,
+                     reg_up: < dateTime >,
+                     institute: < string >,
+                     graduate_year: < integer >,
+                     id_user: < integer >
+                  }
+               ]
+            }
          }
 
 ## Função searchCurByAllInt
@@ -256,5 +269,5 @@ Busca dos currículos ligados à todos os interesses de uma empresa
          {
             code: < integer(200|400) >,
             message: < string >
-            data: [ ]
+            data: 
          }
