@@ -1,5 +1,5 @@
 # Introdução 
-O documento abaixo descreve as funções das classes Controller existentes no projeto CurriculoIncit. Os nomes das classes são: UserController.php, CurriculumController.php
+O documento abaixo descreve as funções das classes Controller existentes no projeto CurriculoIncit. Os nomes das classes são: _UserController.php_, _CurriculumController.php_
 
 ## Classe UserController.php
 É uma classe do Controller responsável por tratar do cadastro de um novo usuário, login, recuperação de senha, adição/remoção de currículo do usuário comum, atualização do arquivo do currículo do usuário comum, adição/remoção de interesses da empresa. Está diretamente ligada às classes model Access.php e System.php 
