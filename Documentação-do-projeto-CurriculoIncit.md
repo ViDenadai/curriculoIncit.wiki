@@ -179,6 +179,7 @@ Remoção de um interesse da empresa
 
 **_Description:_**
 Atualização do arquivo de currículo do usuário comum
+
 **_Method:_** POST
 
 **_Params:_** 
@@ -201,6 +202,7 @@ Atualização do arquivo de currículo do usuário comum
 
 **_Description:_**
 Remoção do currículo do usuário comum
+
 **_Method:_** POST
 
 **_Params:_** 
