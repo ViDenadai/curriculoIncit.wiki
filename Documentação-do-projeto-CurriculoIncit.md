@@ -28,7 +28,7 @@ Criação de uma nova conta
          }
 
 ## Função login 
-**_/login_**
+**_/login2_**
 
 **_Description:_**
 Acesso à plataforma
