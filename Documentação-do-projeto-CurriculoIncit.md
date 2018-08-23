@@ -47,7 +47,10 @@ Acesso à plataforma
          {
             code: < integer(200|400) >,
             message: < string >
-            data: [ ]
+            data: [ 
+               user_type: < boolean(0|1) >
+               id: < integer >
+            ]
          }
 
 ## Função forgetMyPass
@@ -69,9 +72,7 @@ Acesso à plataforma
          {
             code: < integer(200|400) >,
             message: < string >
-            data: {
-               user_type: < boolean(0|1) >
-            }
+            data: [ ] 
          }
 
 ## Função forgetMyPass
@@ -240,7 +241,7 @@ Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
          {
             code: < integer(200|400) >,
             message: < string >
-            data: { 
+            data: [ 
                interests: [
                   {
                      id: < integer >,    
@@ -254,7 +255,7 @@ Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
                      id_user: < integer >
                   }
                ]
-            }
+            ]
          }
 
 ## Função searchCurByAllInt
@@ -276,7 +277,7 @@ Busca dos currículos ligados à todos os interesses de uma empresa
          {
             code: < integer(200|400) >,
             message: < string >
-            data: 
+            data: [
                interests: [
                   {
                      id: < integer >,    
@@ -290,4 +291,5 @@ Busca dos currículos ligados à todos os interesses de uma empresa
                      id_user: < integer >
                   }
                ]
+            ]
          }
