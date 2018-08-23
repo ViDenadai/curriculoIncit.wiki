@@ -69,7 +69,9 @@ Acesso à plataforma
          {
             code: < integer(200|400) >,
             message: < string >
-            data: [ ]
+            data: {
+               user_type: < boolean(0|1) >
+            }
          }
 
 ## Função forgetMyPass
