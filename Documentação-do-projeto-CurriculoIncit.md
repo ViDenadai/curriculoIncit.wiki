@@ -48,8 +48,8 @@ Acesso à plataforma
             code: < integer(200|400) >,
             message: < string >
             data: [ 
+               token: < string >
                user_type: < boolean(0|1) >
-               id: < integer >
             ]
          }
 
