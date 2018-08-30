@@ -116,7 +116,7 @@ Adição de novos currículos do usuário comum
          {
             area: < string >,
             course: < string >,
-            id_file: < integer >,
+            file: < file >,
             institute: < string >,
             graduate_year: < integer >,
             id_user: < integer >,
