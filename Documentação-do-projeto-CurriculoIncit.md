@@ -109,6 +109,12 @@ Acesso à plataforma
 **_Description:_**
 Adição de novos currículos do usuário comum
 
+**_Header:_** 
+
+         {
+            Authorization: < Token(string) >
+         {
+
 **_Method:_** POST
 
 **_Params:_** 
@@ -119,7 +125,6 @@ Adição de novos currículos do usuário comum
             file: < file >,
             institute: < string >,
             graduate_year: < integer >,
-            id_user: < integer >,
             habilities: [ string ]
          }
 
@@ -137,13 +142,18 @@ Adição de novos currículos do usuário comum
 **_Description:_**
 Adição de novos interesses da empresa
 
+**_Header:_** 
+
+         {
+            Authorization: < Token(string) >
+         {
+
 **_Method:_** POST
 
 **_Params:_** 
 
          {
-            interests: [ string ],
-            id_user: < integer >
+            interests: [ string ]
          }
 
 **_Response:_** JSON
@@ -162,11 +172,16 @@ Remoção de um interesse da empresa
 
 **_Method:_** POST
 
+**_Header:_** 
+
+         {
+            Authorization: < Token(string) >
+         {
+
 **_Params:_** 
 
          {
-            interest: < string >,
-            id_user: < integer >
+            interest: < string >
          }
 
 **_Response:_** JSON
@@ -185,10 +200,15 @@ Atualização do arquivo de currículo do usuário comum
 
 **_Method:_** POST
 
+**_Header:_** 
+
+         {
+            Authorization: < Token(string) >
+         {
+
 **_Params:_** 
 
          {
-            id_user: < integer >,
             id_file: < integer >
          }
 
@@ -201,18 +221,18 @@ Atualização do arquivo de currículo do usuário comum
          }
 
 ## Função removeCurriculum
-**_/updateCurriculum_**
+**_/removeCurriculum_**
 
 **_Description:_**
 Remoção do currículo do usuário comum
 
 **_Method:_** POST
 
-**_Params:_** 
+**_Header:_** 
 
          {
-            id_user: < integer >
-         }
+            Authorization: < Token(string) >
+         {
 
 **_Response:_** JSON
 
@@ -228,7 +248,7 @@ Remoção do currículo do usuário comum
 **_Description:_**
 Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
 
-**_Method:_** POST
+**_Method:_** GET
 
 **_Params:_** 
 
@@ -264,13 +284,13 @@ Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
 **_Description:_**
 Busca dos currículos ligados à todos os interesses de uma empresa
 
-**_Method:_** POST
+**_Method:_** GET
 
-**_Params:_** 
+**_Header:_** 
 
          {
-            id_user: < integer >
-         }
+            Authorization: < Token(string) >
+         {
 
 **_Response:_** JSON
 
