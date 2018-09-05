@@ -262,7 +262,7 @@ Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
             code: < integer(200|400) >,
             message: < string >
             data: [ 
-               interests: [
+               curricula: [
                   {
                      id: < integer >,    
                      area: < string >,
@@ -298,7 +298,7 @@ Busca dos currículos ligados à todos os interesses de uma empresa
             code: < integer(200|400) >,
             message: < string >
             data: [
-               interests: [
+               curricula: [
                   {
                      id: < integer >,    
                      area: < string >,
@@ -311,5 +311,29 @@ Busca dos currículos ligados à todos os interesses de uma empresa
                      id_user: < integer >
                   }
                ]
+            ]
+         }
+
+## Função searchInt
+**_/searchInt_**
+
+**_Description:_**
+Busca os interesses de uma empresa
+
+**_Method:_** GET
+
+**_Header:_** 
+
+         {
+            Authorization: < Token(string) >
+         {
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [
+               interests: [ string ]
             ]
          }
