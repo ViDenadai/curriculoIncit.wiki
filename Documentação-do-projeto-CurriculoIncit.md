@@ -209,7 +209,7 @@ Atualização do arquivo de currículo do usuário comum
 **_Params:_** 
 
          {
-            id_file: < integer >
+            file: < file >
          }
 
 **_Response:_** JSON
@@ -264,15 +264,14 @@ Busca dos currículos ligados à uma lista de interesses fornecidos pela empresa
             data: [ 
                curricula: [
                   {
-                     id: < integer >,    
+                     name: < string >,    
                      area: < string >,
                      course: < string >,
-                     id_file: < integer >,
-                     reg_date: < dateTime >,
-                     reg_up: < dateTime >,
-                     institute: < string >,
                      graduate_year: < integer >,
-                     id_user: < integer >
+                     hash_file: < string >,
+                     institute: < string >,
+                     reg_up: < dateTime >,
+                     habilities: [ string ]
                   }
                ]
             ]
@@ -300,15 +299,14 @@ Busca dos currículos ligados à todos os interesses de uma empresa
             data: [
                curricula: [
                   {
-                     id: < integer >,    
+                     name: < string >,    
                      area: < string >,
                      course: < string >,
-                     id_file: < integer >,
-                     reg_date: < dateTime >,
-                     reg_up: < dateTime >,
-                     institute: < string >,
                      graduate_year: < integer >,
-                     id_user: < integer >
+                     hash_file: < string >,
+                     institute: < string >,
+                     reg_up: < dateTime >,
+                     habilities: [ string ]
                   }
                ]
             ]
