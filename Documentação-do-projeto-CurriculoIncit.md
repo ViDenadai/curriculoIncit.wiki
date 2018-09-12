@@ -335,3 +335,38 @@ Busca os interesses de uma empresa
                interests: [ string ]
             ]
          }
+
+## Função getCurriculum
+**_/getCurriculum_**
+
+**_Description:_**
+Busca o currículo do usuário e as habilidades ligadas à ele
+
+**_Method:_** GET
+
+**_Header:_** 
+
+         {
+            Authorization: < Token(string) >
+         {
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [
+               curricula: [
+                  {
+                     name: < string >,    
+                     area: < string >,
+                     course: < string >,
+                     graduate_year: < integer >,
+                     hash_file: < string >,
+                     institute: < string >,
+                     reg_up: < dateTime >,
+                     habilities: [ string ]
+                  }
+               ]
+            ]
+         }
