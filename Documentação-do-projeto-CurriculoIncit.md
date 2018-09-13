@@ -53,8 +53,8 @@ Acesso à plataforma
             ]
          }
 
-## Função forgetMyPass
-**_/forgetMyPass_**
+## Função forgotMyPass
+**_/forgotMyPass_**
 
 **_Description:_**
 1ª Parte da Recuperação de senha - Responsável por tratar a inserção na tabela request_password e enviar o e-mail ao usuário
