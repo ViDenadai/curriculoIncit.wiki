@@ -75,19 +75,40 @@ Acesso à plataforma
             data: [ ] 
          }
 
-## Função forgetMyPass
-**_/changeMyPass_**
+## Função verifyHashChangePass
+**_/verifyHashChangePass_**
 
 **_Description:_**
-2ª Parte da Recuperação de senha - Comparação da hash proveniente do e-mail e alteração da senha
+2ª Parte da Recuperação de senha - Comparação da hash e do id(key => hash e id do usuário criptografados) provenientes do email com as entradas da tabela request_password
 
 **_Method:_** POST
 
 **_Params:_** 
 
          {
-            hash: < string >,
-            email: < string >,
+            key: < Token(string) >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
+
+## Função changeMyPass
+**_/changeMyPass_**
+
+**_Description:_**
+3ª Parte da Recuperação de senha - Alteração da senha
+
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+            key: < Token(string) >,
             newPass: < string >
          }
 
