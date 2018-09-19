@@ -1,8 +1,8 @@
 # Classe UserController.php
 É uma classe do Controller responsável por verificar se já existe um usuário com um certo e-mail, tratar do cadastro de um novo usuário, login, recuperação de senha. Está diretamente ligada às classes model Access.php e Account.php 
 
-## Função emailIsUnique
-**_/emailIsUnique_**
+## Função IsEmailUnique
+**_/IsEmailUnique_**
 
 **_Description:_**
 Verifica se o e-mail já está atrelado à um usuário
