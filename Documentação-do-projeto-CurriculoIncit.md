@@ -1,5 +1,27 @@
 # Classe UserController.php
-É uma classe do Controller responsável por tratar do cadastro de um novo usuário, login, recuperação de senha, adição/remoção de currículo do usuário comum, atualização do arquivo do currículo do usuário comum, adição/remoção de interesses da empresa. Está diretamente ligada às classes model Access.php e System.php 
+É uma classe do Controller responsável por verificar se já existe um usuário com um certo e-mail, tratar do cadastro de um novo usuário, login, recuperação de senha. Está diretamente ligada às classes model Access.php e Account.php 
+
+## Função emailIsUnique
+**_/emailIsUnique_**
+
+**_Description:_**
+Verifica se o e-mail já está atrelado à um usuário
+
+**_Method:_** POST
+
+**_Params:_** 
+
+         {
+             email: < string >
+         }
+
+**_Response:_** JSON
+
+         {
+            code: < integer(200|400) >,
+            message: < string >
+            data: [ ]
+         }
 
 ## Função newAccount 
 **_/newAccount_**
@@ -121,7 +143,7 @@ Acesso à plataforma
          }
 
 # Classe CurriculumController.php
-É uma classe do Controller responsável pela adição/remoção de currículo do usuário comum, atualização do arquivo do currículo do usuário comum, adição/remoção de interesses da empresa. Está diretamente ligada às classes model System.php 
+É uma classe do Controller responsável pela adição/remoção/recuperação de currículo do usuário comum, atualização do arquivo do currículo do usuário comum, adição/remoção de interesses da empresa, busca de currículos por interesse. Está diretamente ligada às classes model Account.php, FileHandler.php e System.php. 
 
 
 ## Função addCurriculum
