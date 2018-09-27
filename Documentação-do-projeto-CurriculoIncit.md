@@ -269,7 +269,7 @@ Atualização do arquivo de currículo do usuário comum
 **_Description:_**
 Remoção do currículo do usuário comum
 
-**_Method:_** POST
+**_Method:_** DEL
 
 **_Header:_** 
 
