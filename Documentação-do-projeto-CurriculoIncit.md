@@ -150,7 +150,7 @@ Acesso à plataforma
 **_/addCurriculum_**
 
 **_Description:_**
-Adição de novos currículos do usuário comum
+Adição de um novo currículo do usuário comum
 
 **_Header:_** 
 
