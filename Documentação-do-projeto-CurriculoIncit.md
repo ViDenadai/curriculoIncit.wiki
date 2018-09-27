@@ -213,7 +213,7 @@ Adição de novos interesses da empresa
 **_Description:_**
 Remoção de um interesse da empresa
 
-**_Method:_** DEL
+**_Method:_** DELETE
 
 **_Header:_** 
 
@@ -269,7 +269,7 @@ Atualização do arquivo de currículo do usuário comum
 **_Description:_**
 Remoção do currículo do usuário comum
 
-**_Method:_** DEL
+**_Method:_** DELETE
 
 **_Header:_** 
 
