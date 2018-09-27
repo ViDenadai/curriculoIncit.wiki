@@ -213,7 +213,7 @@ Adição de novos interesses da empresa
 **_Description:_**
 Remoção de um interesse da empresa
 
-**_Method:_** POST
+**_Method:_** DEL
 
 **_Header:_** 
 
