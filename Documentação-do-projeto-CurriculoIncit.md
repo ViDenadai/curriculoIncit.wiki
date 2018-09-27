@@ -103,7 +103,7 @@ Acesso à plataforma
 **_Description:_**
 2ª Parte da Recuperação de senha - Comparação da hash e do id(key => hash e id do usuário criptografados) provenientes do email com as entradas da tabela request_password
 
-**_Method:_** POST
+**_Method:_** GET
 
 **_Params:_** 
 
